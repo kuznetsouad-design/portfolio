@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Фетта — Аркадий Кузнецов</title>
+    <meta name="description" content="Редизайн сервиса подарков и сборов для контент-креаторов. От первого желания в вишлисте до получения подарка.">
+    <meta name="theme-color" content="#f6f5f1">
+    <link rel="canonical" href="https://kuznetsovad.site/fetta/">
+    <link rel="alternate" hreflang="ru" href="https://kuznetsovad.site/fetta/">
+    <link rel="alternate" hreflang="en" href="https://kuznetsovad.site/en/fetta/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="kuznetsov.a">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Фетта — Аркадий Кузнецов">
+    <meta property="og:description" content="Редизайн сервиса подарков и сборов для контент-креаторов. От первого желания в вишлисте до получения подарка.">
+    <meta property="og:url" content="https://kuznetsovad.site/fetta/">
+    <meta property="og:image" content="https://kuznetsovad.site/assets/cases/fetta-hero.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="/assets/fonts/onest.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="/portfolio.css">
+    <script defer src="/portfolio-analytics.js"></script>
+    <script defer src="/contact-links.js"></script>
+    <script defer src="/portfolio.js"></script>
+  </head>
+  <body id="top" class="case fetta">
+    <header class="topbar wrap">
+      <a class="back" href="/#projects">←  Все проекты</a>
+      <a class="monogram" href="/" aria-label="Главная"><span>ak</span></a>
+      <nav class="language-toggle" aria-label="Язык">
+        <a class="language-toggle__item" hreflang="ru" href="/fetta/" aria-current="page">RU</a>
+        <span aria-hidden="true">/</span>
+        <a class="language-toggle__item" hreflang="en" href="/en/fetta/">EN</a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <article>
+        <header class="case-intro">
+          <h1>Фетта</h1>
+          <p>Редизайн сервиса подарков и сборов для контент-креаторов.<br> От первого желания в вишлисте до получения подарка.</p>
+          <ul><li>Продуктовый дизайнер</li><li>Веб и мобильная версия</li><li>Июль — ноябрь 2026</li></ul>
+        </header>
+        <figure class="figure">
+          <a class="enlarge" href="/assets/cases/fetta-hero.png" aria-label="Увеличить. Вишлист с двумя сборами, товарами и рейтингом дарителей"><img src="/assets/cases/fetta-hero.png" width="1044" height="622" alt="Вишлист с двумя сборами, товарами и рейтингом дарителей" fetchpriority="high"></a>
+        </figure>
+        <dl class="metrics">
+          <div><dt>+14 п. п.</dt><dd>Доля завершённых регистраций<br> выросла с 61% до 75%</dd></div>
+          <div><dt>+11%</dt><dd>Рост конверсии<br> из корзины в оплату</dd></div>
+          <div><dt>100+</dt><dd>Компонентов в общей<br> библиотеке Figma</dd></div>
+        </dl>
+        <h2 class="measure gap36 subhead">С чего начался редизайн</h2>
+        <p class="measure gap12">Когда я пришёл в Фетту, сервис уже работал. Команда проектировала интерфейс прямо в коде, актуальных макетов не было. Я восстановил экраны по сайту и перенёс компоненты из Storybook в Figma.</p>
+        <p class="measure gap12">В Яндекс Метрике я изучил воронку регистрации, карты кликов и скроллинга. В Вебвизоре посмотрел, где пользователи останавливались на компьютере и телефоне. Потом сам прошёл путь от регистрации до выбора подарка.</p>
+        <p class="measure gap12">Для первого входа в вишлист нужно было придумать свободный ник. Узнать, куда придёт подарок, можно было только в настройках. <strong>Я предложил пересмотреть весь путь.</strong> Позже часть проблем подтвердилась в отзывах, которые собрала продакт-менеджер.</p>
+        <p class="measure gap12">С владельцами продукта мы решили начать с регистрации и вишлиста. По ходу редизайна я пополнял библиотеку компонентов, описывал сценарии для разработчиков и сверял их с тестовой версией сайта.</p>
+        <h2 class="measure gap72" id="wishlist"><span class="chapter">01<span>/</span>Вишлист</span>Вишлист сразу после регистрации</h2>
+        <p class="measure gap12">После подтверждения почты открывалась анкета. Имя и описание можно было пропустить, но без уникального ника перейти в вишлист не получалось.</p>
+        <p class="measure gap12"><strong>Я убрал обязательную анкету.</strong> После регистрации Фетта сама создаёт ник и открывает вишлист. Поменять ник и добавить фото можно позже в профиле.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-start.png" aria-label="Увеличить. До редизайна нужно было придумать ник. Теперь сразу открывается пустой вишлист"><img src="/assets/cases/fetta-start.png" width="1044" height="540" alt="До редизайна нужно было придумать ник. Теперь сразу открывается пустой вишлист" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap44 subhead">Как я перегруппировал меню</h3>
+        <p class="measure gap12">Запомнить семь иконок без подписей было непросто. Я сохранил порядок первых четырёх разделов, разделил меню на группы и подписал пункты. Интеграции оставил на виду, чтобы стримеры быстро находили настройки OBS.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-sidebar.png" aria-label="Увеличить. Меню до и после редизайна, в свёрнутом и раскрытом виде"><img src="/assets/cases/fetta-sidebar.png" width="1044" height="588" alt="Меню до и после редизайна, в свёрнутом и раскрытом виде" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap44 subhead">Одна кнопка для товара и сбора</h3>
+        <p class="measure gap12">Кнопка «+ Желание» открывает две вкладки. Товар можно добавить по ссылке с Ozon, вручную или через расширение браузера.</p>
+        <p class="measure gap12">Для сбора можно указать сумму, срок или оба условия. На консоль нужна конкретная сумма. Приют может собирать на корм до конца месяца без ограничения по сумме.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-create.png" aria-label="Увеличить. Две вкладки формы «Добавить желание» для товара и для сбора"><img src="/assets/cases/fetta-create.png" width="1044" height="586" alt="Две вкладки формы «Добавить желание» для товара и для сбора" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap44 subhead">Если на подарок есть только 50 ₽</h3>
+        <p class="measure gap12">Когда товары и сборы были в разных разделах, даритель мог увидеть дорогие подарки и уйти, так и не узнав, что на один из них уже собирают деньги.</p>
+        <p class="measure gap12"><strong>Я объединил товары и сборы в одной сетке.</strong> Рядом с геймпадом за 6 100 ₽ можно увидеть сбор на консоль и поучаствовать даже с 50 ₽.</p>
+        <p class="measure gap12">Кнопка корзины на фото напоминала обычную покупку в интернет-магазине. Я перенёс её под описание и подписал в зависимости от действия. У товара появилась кнопка <strong>«Подарить»</strong>, у сбора — <strong>«Поддержать»</strong>.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-wishlist.png" aria-label="Увеличить. Сбор на консоль и геймпад с кнопками «Поддержать» и «Подарить»"><img src="/assets/cases/fetta-wishlist.png" width="1044" height="648" alt="Сбор на консоль и геймпад с кнопками «Поддержать» и «Подарить»" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">Я проверял карточки на разном контенте. Даже если у товара длинное название, а у сбора нет срока, обе кнопки должны оставаться на одной линии.</p>
+        <h2 class="measure gap72" id="supporters"><span class="chapter">02<span>/</span>Дарители</span>Как сделать заметным даже небольшой взнос</h2>
+        <p class="measure gap12">В профиле уже был общий рейтинг дарителей. Я предложил показывать тройку лидеров в каждом сборе. В соседней вкладке оставил все взносы и сообщения. Так даже тот, кто внёс 50 ₽, может увидеть своё имя.</p>
+        <p class="measure gap12"><strong>В рейтинге взносы складываются.</strong> В этом примере два перевода по 300 ₽ принесли дарителю второе место. В списке сохранились оба сообщения.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-rank.png" aria-label="Увеличить. Два взноса по 300 ₽ в списке и их сумма в рейтинге сбора"><img src="/assets/cases/fetta-rank.png" width="1044" height="588" alt="Два взноса по 300 ₽ в списке и их сумма в рейтинге сбора" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">Мы согласовали механику с командой. Я рассчитывал, что возможность попасть в тройку даст повод поддержать сбор ещё раз. Проверить эту гипотезу можно по доле дарителей, которые повторно вносят деньги в тот же сбор.</p>
+        <h3 class="measure gap44 subhead">Как найти дарителя, если не ответил сразу</h3>
+        <p class="measure gap12">Команда сообщила, что многие подарки остаются без ответа.</p>
+        <p class="measure gap12">Я добавил имя дарителя в историю. Если подарок уже ушёл из ленты, получатель найдёт его по фото и увидит, кому ответить. У анонимных подарков имя скрыто.</p>
+        <p class="measure gap12">Чтобы поблагодарить дарителя, можно выбрать <strong>готовый ответ</strong> или сохранить и настроить свою фразу. К сообщению можно прикрепить фото и показать подарок в деле.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-thanks.png" aria-label="Увеличить. История подарков, имя дарителя и варианты благодарности"><img src="/assets/cases/fetta-thanks.png" width="1044" height="548" alt="История подарков, имя дарителя и варианты благодарности" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">Из истории можно вернуть вещь в вишлист, скрыть подарок или повторить завершённый сбор.</p>
+        <h2 class="measure gap72" id="delivery"><span class="chapter">03<span>/</span>Доставка</span>Куда приедет подарок</h2>
+        <p class="measure gap12">Раньше пункт выдачи можно было добавить только в настройках. При создании желания получатель не видел, по какому адресу приедет подарок.</p>
+        <p class="measure gap12"><strong>Я перенёс выбор пункта выдачи в форму добавления желания.</strong> Можно выбрать сохранённый пункт или найти новый. Адрес видно в карточке товара, там же его можно изменить. Для дарителя адрес скрыт.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-delivery.png" aria-label="Увеличить. Карточка желания и выбор способа получения при редактировании"><img src="/assets/cases/fetta-delivery.png" width="1044" height="648" alt="Карточка желания и выбор способа получения при редактировании" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">На тестовом сайте я заметил, что при ручном добавлении товара сервис пропускает выбор доставки. Я описал разработчикам, как повторить ошибку, и предложил открывать тот же экран, что и при добавлении по ссылке.</p>
+        <h3 class="measure gap44 subhead">Как найти пункт, если геолокация отключена</h3>
+        <p class="measure gap12">Раньше данные пункта вводили вручную. Я уточнил у разработчиков, что возвращает Ozon. По адресу можно получить координаты и найти ближайшие пункты. Для поиска достаточно начать вводить улицу и выбрать подсказку.</p>
+        <p class="measure gap12">Ближайший пункт не всегда удобнее. Я добавил к расстоянию график работы и срок хранения. В примере на Тверской в доме 18 подарок хранится две недели, а в круглосуточном постамате в доме 84 — два дня.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-search.png" aria-label="Увеличить. Поиск пункта по адресу и сравнение графика работы и срока хранения"><img src="/assets/cases/fetta-search.png" width="1044" height="476" alt="Поиск пункта по адресу и сравнение графика работы и срока хранения" loading="lazy" decoding="async"></a>
+        </figure>
+        <h2 class="measure gap72" id="cart"><span class="chapter">04<span>/</span>Корзина</span>Как оплатить часть корзины</h2>
+        <p class="measure gap12">Я предложил общую корзину для нескольких получателей и проверил три варианта — с одним, двумя и пятью людьми. Для одного хватило имени и фото. Пять вкладок я заменил компактным списком с суммами.</p>
+        <p class="measure gap12">В примере даритель выбрал двух получателей из пяти. Заказ со сбором стоит 74 970 ₽. С баланса спишется 20 000 ₽, поэтому <strong>на кнопке я показал доплату картой — 54 970 ₽</strong>. Остальные подарки останутся в корзине.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-cart.png" aria-label="Увеличить. В корзине выбраны два получателя из пяти. С учётом баланса к оплате картой 54 970 ₽"><img src="/assets/cases/fetta-cart.png" width="1044" height="546" alt="В корзине выбраны два получателя из пяти. С учётом баланса к оплате картой 54 970 ₽" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap24 subhead">Как рост конверсии мог повлиять на выручку</h3>
+        <p class="measure gap12">Я рассчитывал, что даритель не отложит весь заказ из-за одного подарка. После релиза конверсия из корзины в оплату выросла на 11%. По общему показателю нельзя определить вклад одной функции.</p>
+        <p class="measure gap12">Допустим, к оплате переходили 20% дарителей. Рост на 11% даёт 22,2%. В обоих сценариях платёж завершают 80% тех, кто перешёл к оплате, а Фетта получает 75 ₽ с каждого оплаченного заказа.</p>
+        <div class="model measure gap12">
+          <table aria-label="Пример расчёта выручки">
+            <thead><tr><th scope="col">На 10 000 корзин</th><th scope="col">Базовый сценарий</th><th scope="col">При росте на 11%</th><th scope="col">Разница</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Перешли к оплате</th><td>2 000</td><td>2 220</td><td>+220</td></tr>
+              <tr><th scope="row">Оплатили заказ</th><td>1 600</td><td>1 776</td><td>+176</td></tr>
+              <tr><th scope="row"><strong>Выручка сервиса</strong></th><td><strong>120 000 ₽</strong></td><td><strong>133 200 ₽</strong></td><td><strong>+13 200 ₽</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="measure gap12 note">Из Метрики взят только рост на 11%. Остальные числа условные.</p>
+        <h2 class="measure gap72" id="gifts"><span class="chapter">05<span>/</span>Подарки</span>Какие подарки уже можно забрать</h2>
+        <p class="measure gap12">В одном заказе три товара. Статус «Получено 1 из 3» ничего не говорит об остальных двух. За ними уже можно идти или они ещё в пути?</p>
+        <p class="measure gap12"><strong>Я показал статус каждой вещи.</strong> Клавиатуру можно забрать до 1 ноября, наушники ещё в пути, а для полученной мыши уже доступен возврат.</p>
+        <p class="measure gap12">В форме возврата я оставил фото товара и номер заказа, чтобы получатель мог проверить, что выбрал нужную вещь.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-items.png" aria-label="Увеличить. Статусы трёх товаров в заказе и форма возврата мыши"><img src="/assets/cases/fetta-items.png" width="1044" height="548" alt="Статусы трёх товаров в заказе и форма возврата мыши" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap48 subhead">Что можно забрать за один визит</h3>
+        <p class="measure gap12">В истории получатель видит, кто сделал подарок и что написал. В «Подарках» — что уже можно забрать и куда за этим идти.</p>
+        <p class="measure gap12">В один пункт могут приехать вещи из разных заказов. Рядом со штрихкодом я показал адрес, срок хранения и фотографии именно тех вещей, которые выдадут по этому коду.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-pickup.png" aria-label="Увеличить. Готовые к выдаче подарки и один штрихкод для наушников и клавиатуры"><img src="/assets/cases/fetta-pickup.png" width="1044" height="578" alt="Готовые к выдаче подарки и один штрихкод для наушников и клавиатуры" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">К выдаче готовы четыре подарка из двух заказов. По этому коду можно забрать наушники и клавиатуру в пункте на Тверской, 18.</p>
+        <h2 class="measure gap72" id="balance"><span class="chapter">06<span>/</span>Баланс</span>За какой подарок пришли деньги</h2>
+        <p class="measure gap12">К балансу я вернулся после разговора с командой. Пользователи спрашивали в поддержке, пришли ли деньги за конкретный подарок, даже когда сумма уже была на счёте.</p>
+        <p class="measure gap12">Я разделил поступления от подарков и сборов. Из списка теперь можно открыть конкретный перевод, посмотреть отправителя и перейти к подарку. На экране ниже это 8 000 ₽ за наушники.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-credit.png" aria-label="Увеличить. Поступления за подарки и детали перевода за наушники"><img src="/assets/cases/fetta-credit.png" width="1044" height="496" alt="Поступления за подарки и детали перевода за наушники" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap48 subhead">Как вывести 33 000 ₽ и оставить деньги со сборов</h3>
+        <p class="measure gap12">Команда обсуждала кнопки «25%», «50%» и «100%». Я предложил проверить простой случай. Получатель хочет вывести все деньги за подарки и оставить на балансе 15 000 ₽ со сборов. Ни одна кнопка не даст нужные 33 000 ₽.</p>
+        <p class="measure gap12">Мы договорились, что <strong>пользователь сам вводит сумму вывода</strong>. Для выплат по расписанию я показал обе суммы. В примере с баланса спишется 35 000 ₽, а на карту после комиссии придёт 33 950 ₽.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-payout.png" aria-label="Увеличить. Состав баланса, выплаты по расписанию и форма ручного вывода"><img src="/assets/cases/fetta-payout.png" width="1044" height="509" alt="Состав баланса, выплаты по расписанию и форма ручного вывода" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap48 subhead">Зачем я вынес историю на главный экран баланса</h3>
+        <p class="measure gap12">Раньше история была спрятана за кнопкой и открывалась в боковой панели справа. Получатель видел общую сумму, но не мог сразу проверить, вошли ли в неё деньги за конкретный подарок.</p>
+        <p class="measure gap12"><strong>Я перенёс историю под сводку баланса.</strong> Поступления и выплаты можно смотреть вместе или по отдельности. В списке виден статус выплаты, а в деталях — комиссия и сумма к зачислению.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-history.png" aria-label="Увеличить. История баланса и выплата на карту. Из 35 000 ₽ после комиссии придёт 33 950 ₽"><img src="/assets/cases/fetta-history.png" width="1044" height="544" alt="История баланса и выплата на карту. Из 35 000 ₽ после комиссии придёт 33 950 ₽" loading="lazy" decoding="async"></a>
+        </figure>
+        <h2 class="measure gap72" id="results"><span class="chapter">07<span>/</span>Итоги</span>Что изменилось после запуска</h2>
+        <p class="measure gap12">Я сверял отдельные сценарии с тестовым сайтом. Сам релиз состоялся уже после моего ухода. Команда обновила вишлист, добавила поиск пунктов по адресу, детализацию баланса и выплаты по расписанию.</p>
+        <p class="measure gap12">Я сравнил показатели в Яндекс Метрике до и после релиза. Доля завершённых регистраций выросла с 61% до 75%, конверсия из корзины в оплату — на 11%. О росте выручки мне рассказала команда Фетты.</p>
+        <h3 class="measure gap36 subhead">Что пришлось вернуть в вишлист</h3>
+        <p class="measure gap12">Я хотел, чтобы даритель видел все способы помочь. Но в общей сетке каждый новый товар сдвигал сбор вниз. Пользователи попросили оставить важные сборы на виду. Команда снова разделила товары и сборы, вернула приоритеты и ручную сортировку.</p>
+        <p class="measure gap12">Я предложил сохранить общую сетку и <strong>закреплять выбранные сборы в отдельном блоке</strong>. Тогда приют мог бы добавлять в вишлист миски и поводки, а сбор на корм по-прежнему был бы виден первым.</p>
+      </article>
+    </main>
+    <footer class="wrap">
+      <nav class="case-pagination" aria-label="Все проекты">
+        <a class="case-pagination__link" href="/vaiti/">
+          <img src="/assets/main-vaiti-card-local-placeholder.png?v=20260620-local-vaiti-placeholder-final-2" width="164" height="92" loading="lazy" alt="">
+          <div><span>Следующий кейс</span><b>ВАЙТИ  →</b></div>
+        </a>
+        <a href="/#projects">←  Все проекты</a>
+        <a href="#top">Наверх  ↑</a>
+      </nav>
+      <div class="contacts">
+        <div>
+          <a class="email" href="mailto:kuznetsouad@gmail.com" aria-label="Email">kuznetsouad@gmail.com <span aria-hidden="true">↗</span></a>
+          <small>© 2026 kuznetsov.a</small>
+        </div>
+        <div class="contact-links">
+          <a class="telegram" href="https://t.me/kuznetsou_a" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+          <a href="/assets/cv-ru.pdf" target="_blank" rel="noopener noreferrer">Резюме <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </footer>
+    <dialog class="viewer" aria-label="Увеличенная иллюстрация">
+      <button type="button" aria-label="Закрыть" autofocus>×</button>
+      <div class="viewport"></div>
+    </dialog>
+  </body>
+</html>

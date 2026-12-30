@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fetta — Arkady Kuznetsov</title>
+    <meta name="description" content="Redesigning a gifting and fundraising platform for creators, from the first wish to picking up a gift.">
+    <meta name="theme-color" content="#f6f5f1">
+    <link rel="canonical" href="https://kuznetsovad.site/en/fetta/">
+    <link rel="alternate" hreflang="ru" href="https://kuznetsovad.site/fetta/">
+    <link rel="alternate" hreflang="en" href="https://kuznetsovad.site/en/fetta/">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="kuznetsov.a">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Fetta — Arkady Kuznetsov">
+    <meta property="og:description" content="Redesigning a gifting and fundraising platform for creators, from the first wish to picking up a gift.">
+    <meta property="og:url" content="https://kuznetsovad.site/en/fetta/">
+    <meta property="og:image" content="https://kuznetsovad.site/assets/cases/fetta-hero.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" href="/assets/fonts/onest.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="/portfolio.css">
+    <script defer src="/portfolio-analytics.js"></script>
+    <script defer src="/contact-links.js"></script>
+    <script defer src="/portfolio.js"></script>
+  </head>
+  <body id="top" class="case fetta">
+    <header class="topbar wrap">
+      <a class="back" href="/en/#projects">←  All projects</a>
+      <a class="monogram" href="/en/" aria-label="Home"><span>ak</span></a>
+      <nav class="language-toggle" aria-label="Language">
+        <a class="language-toggle__item" hreflang="ru" href="/fetta/">RU</a>
+        <span aria-hidden="true">/</span>
+        <a class="language-toggle__item" hreflang="en" href="/en/fetta/" aria-current="page">EN</a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <article>
+        <header class="case-intro">
+          <h1>Fetta</h1>
+          <p>Redesigning a gifting and fundraising platform for creators,<br> from the first wish to picking up a gift.</p>
+          <ul><li>Product Designer</li><li>Desktop and mobile web</li><li>July – November 2026</li></ul>
+        </header>
+        <figure class="figure">
+          <a class="enlarge" href="/assets/cases/fetta-hero.png" aria-label="Enlarge. A wishlist with two fundraisers, gifts and the top supporters"><img src="/assets/cases/fetta-hero.png" width="1044" height="622" alt="A wishlist with two fundraisers, gifts and the top supporters" fetchpriority="high"></a>
+        </figure>
+        <dl class="metrics">
+          <div><dt>+14 pp</dt><dd>Registration completion<br> rose from 61% to 75%</dd></div>
+          <div><dt>+11%</dt><dd>Conversion increase<br> from cart to checkout</dd></div>
+          <div><dt>100+</dt><dd>Components in the<br> shared Figma library</dd></div>
+        </dl>
+        <h2 class="measure gap36 subhead">Where the redesign started</h2>
+        <p class="measure gap12">When I joined Fetta, the service was already live. The team designed directly in code, so the design files were out of date. I recreated the screens from the site and brought the Storybook components into Figma.</p>
+        <p class="measure gap12">I studied the registration funnel, click maps and scroll maps in Yandex Metrica. I watched session recordings to see where people stopped on desktop and mobile. I also went through the entire flow from signing up to choosing a gift.</p>
+        <p class="measure gap12">People had to find an available username before they could see their wishlist. The only place to check a delivery address was in settings. <strong>I proposed revisiting the whole journey.</strong> Feedback the product manager collected later confirmed some of these issues.</p>
+        <p class="measure gap12">The product owners and I decided to start with registration and the wishlist. As the redesign progressed, I added to the component library, documented flows for developers and checked them on the test site.</p>
+        <h2 class="measure gap72" id="wishlist"><span class="chapter">01<span>/</span>Wishlist</span>Straight to the wishlist after signing up</h2>
+        <p class="measure gap12">After confirming their email, people landed on a profile form. They could skip the name and description, but they had to pick a unique username to continue.</p>
+        <p class="measure gap12"><strong>I removed the mandatory form.</strong> Fetta now generates a username and opens the wishlist right away. People can change their username and add a photo later in their profile.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-start.png" aria-label="Enlarge. The old username form and the new first visit to a wishlist"><img src="/assets/cases/fetta-start.png" width="1044" height="540" alt="The old username form and the new first visit to a wishlist" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap44 subhead">How I regrouped the menu</h3>
+        <p class="measure gap12">Seven unlabelled icons were hard to remember. I kept the first four sections in their original order, grouped the menu items and added labels. Integrations stayed visible so streamers could quickly find their OBS settings.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-sidebar.png" aria-label="Enlarge. Original menu and the new collapsed and expanded navigation"><img src="/assets/cases/fetta-sidebar.png" width="1044" height="588" alt="Original menu and the new collapsed and expanded navigation" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap44 subhead">One button for products and fundraisers</h3>
+        <p class="measure gap12">“Add a wish” opens a form with two tabs. People can add a product with an Ozon link, enter it manually or use the browser extension.</p>
+        <p class="measure gap12">A fundraiser can have a target amount, a deadline or both. A game console has a fixed price. An animal shelter might want to collect as much as possible for food until the end of the month.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-create.png" aria-label="Enlarge. The two ways to add a wish, as a product or as a fundraiser"><img src="/assets/cases/fetta-create.png" width="1044" height="586" alt="The two ways to add a wish, as a product or as a fundraiser" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap44 subhead">What if I only have ₽50 to give?</h3>
+        <p class="measure gap12">When products and fundraisers lived in separate sections, a visitor could see an expensive gift and leave without discovering that a fundraiser for it was already underway.</p>
+        <p class="measure gap12"><strong>I put products and fundraisers in the same grid.</strong> Next to a ₽6,100 controller, someone could see a fundraiser for the console and contribute as little as ₽50.</p>
+        <p class="measure gap12">The cart button sat on the product photo and made gifting feel like shopping for yourself. I moved it below the description and named the actions <strong>“Give a gift”</strong> for products and <strong>“Contribute”</strong> for fundraisers.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-wishlist.png" aria-label="Enlarge. A fundraiser for a console beside a controller that can be gifted directly"><img src="/assets/cases/fetta-wishlist.png" width="1044" height="648" alt="A fundraiser for a console beside a controller that can be gifted directly" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">I checked the cards with different content. Even if a product has a long name and a fundraiser has no deadline, the two buttons should still line up.</p>
+        <h2 class="measure gap72" id="supporters"><span class="chapter">02<span>/</span>Supporters</span>Making even small contributions visible</h2>
+        <p class="measure gap12">Profiles already had an overall leaderboard. I proposed showing the top three supporters of each fundraiser. The next tab lists every contribution and message, so even someone who gave ₽50 can find their name.</p>
+        <p class="measure gap12"><strong>The leaderboard adds up each person’s gifts.</strong> Here two payments of ₽300 earned a supporter second place. Both messages are still in the list.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-rank.png" aria-label="Enlarge. Two contributions of ₽300 each and their combined total on the leaderboard"><img src="/assets/cases/fetta-rank.png" width="1044" height="588" alt="Two contributions of ₽300 each and their combined total on the leaderboard" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">The team agreed on this approach. I thought the chance to reach the top three might encourage someone to contribute again. One way to test this would be to track the share of supporters who return to the same fundraiser.</p>
+        <h3 class="measure gap44 subhead">Finding a giver when you missed their message</h3>
+        <p class="measure gap12">The team told me that many gifts went unanswered.</p>
+        <p class="measure gap12">I added the giver’s name to the gift history. Once a gift leaves the feed, its recipient can still find it by photo and see who sent it. Anonymous gifts stay anonymous.</p>
+        <p class="measure gap12">To thank someone, recipients can choose a <strong>quick reply</strong> or write and save their own message. They can also attach a photo of the gift in use.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-thanks.png" aria-label="Enlarge. Gift history with the giver’s name and suggested replies"><img src="/assets/cases/fetta-thanks.png" width="1044" height="548" alt="Gift history with the giver’s name and suggested replies" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">From their history, recipients can add an item back to the wishlist, hide a gift or repeat a completed fundraiser.</p>
+        <h2 class="measure gap72" id="delivery"><span class="chapter">03<span>/</span>Delivery</span>Where will my gift go?</h2>
+        <p class="measure gap12">Previously, recipients could only add a pickup point in settings. When adding a wish, they couldn’t see where the gift would arrive.</p>
+        <p class="measure gap12"><strong>I moved pickup selection into the new wish form.</strong> People can choose a saved location or find a new one. They can view and change the address on the product card. It stays private from the giver.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-delivery.png" aria-label="Enlarge. A wish and its delivery options in the editor"><img src="/assets/cases/fetta-delivery.png" width="1044" height="648" alt="A wish and its delivery options in the editor" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">I noticed on the test site that adding a product manually skipped delivery selection. I sent the developers steps to reproduce the issue and proposed opening the same screen as when adding a link.</p>
+        <h3 class="measure gap44 subhead">Finding a pickup point without location access</h3>
+        <p class="measure gap12">Previously people had to type in the pickup point details. I checked with developers what data Ozon could return. An address was enough to get coordinates and locate nearby points. Now people can start typing a street and choose a suggestion.</p>
+        <p class="measure gap12">The closest location isn’t always the best one. I added opening hours and storage time alongside distance. In this example, the Tverskaya Street branch at number 18 holds gifts for two weeks, while the 24-hour locker at number 84 holds them for two days.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-search.png" aria-label="Enlarge. Address search showing pickup hours and storage times"><img src="/assets/cases/fetta-search.png" width="1044" height="476" alt="Address search showing pickup hours and storage times" loading="lazy" decoding="async"></a>
+        </figure>
+        <h2 class="measure gap72" id="cart"><span class="chapter">04<span>/</span>Cart</span>Checking out part of a cart</h2>
+        <p class="measure gap12">I proposed a shared cart for several recipients and checked layouts for one, two and five people. For a single recipient, a name and photo were enough. For five, I replaced tabs with a compact list showing individual totals.</p>
+        <p class="measure gap12">The giver selected two out of five recipients. The order costs ₽74,970 including the fee. Their balance covers ₽20,000, so <strong>the button shows the ₽54,970 left to pay by card</strong>. The remaining gifts stay in the cart.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-cart.png" aria-label="Enlarge. Two out of five recipients selected with ₽54,970 left to pay by card"><img src="/assets/cases/fetta-cart.png" width="1044" height="546" alt="Two out of five recipients selected with ₽54,970 left to pay by card" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap24 subhead">How conversion could affect revenue</h3>
+        <p class="measure gap12">My aim was to keep one undecided gift from delaying the whole order. Cart-to-checkout conversion rose by 11% after release. The overall change can’t tell us how much came from a single feature.</p>
+        <p class="measure gap12">Suppose 20% of givers went to checkout. An 11% relative increase brings that to 22.2%. In both scenarios, 80% of those who reach checkout pay, and Fetta receives ₽75 for each completed order.</p>
+        <div class="model measure gap12">
+          <table aria-label="Illustrative revenue model">
+            <thead><tr><th scope="col">Per 10,000 carts</th><th scope="col">Baseline</th><th scope="col">With 11% growth</th><th scope="col">Change</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Reached checkout</th><td>2,000</td><td>2,220</td><td>+220</td></tr>
+              <tr><th scope="row">Paid orders</th><td>1,600</td><td>1,776</td><td>+176</td></tr>
+              <tr><th scope="row">Service revenue</th><td>₽120,000</td><td>₽133,200</td><td>+₽13,200</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="measure gap12 note">Only the 11% increase comes from Metrica. All other figures in this model are illustrative.</p>
+        <h2 class="measure gap72" id="gifts"><span class="chapter">05<span>/</span>Gifts</span>Which gifts are ready for pickup?</h2>
+        <p class="measure gap12">There are three items in one order. “1 of 3 received” tells you nothing about the other two. Can you pick them up yet, or are they still on their way?</p>
+        <p class="measure gap12"><strong>I gave each item its own status.</strong> The keyboard is available until November 1, the headphones are still in transit and the mouse is already eligible for a return.</p>
+        <p class="measure gap12">I kept the product photo and order number on the return form so recipients can check that they picked the correct item.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-items.png" aria-label="Enlarge. Three different item statuses and the return form for a mouse"><img src="/assets/cases/fetta-items.png" width="1044" height="548" alt="Three different item statuses and the return form for a mouse" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap48 subhead">What you can collect in one visit</h3>
+        <p class="measure gap12">The history shows who sent a gift and what they wrote. The Gifts page shows what’s ready to collect and where to go.</p>
+        <p class="measure gap12">Items from different orders can arrive at the same pickup point. Next to the barcode, I showed the address, the pickup deadline and photos of the exact items covered by that code.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-pickup.png" aria-label="Enlarge. Gifts ready for pickup and one barcode for headphones and a keyboard"><img src="/assets/cases/fetta-pickup.png" width="1044" height="578" alt="Gifts ready for pickup and one barcode for headphones and a keyboard" loading="lazy" decoding="async"></a>
+        </figure>
+        <p class="measure gap24">Four gifts from two orders are ready. This code covers the headphones and keyboard at 18 Tverskaya Street.</p>
+        <h2 class="measure gap72" id="balance"><span class="chapter">06<span>/</span>Balance</span>Which gift was I paid for?</h2>
+        <p class="measure gap12">I revisited the balance after a conversation with the team. People contacted support to ask if a particular gift had been credited, even when the money was already in their account.</p>
+        <p class="measure gap12">I separated income from gifts and fundraisers. From the list, recipients can open a transfer, see who sent it and go to the gift. Here it’s ₽8,000 for a pair of headphones.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-credit.png" aria-label="Enlarge. Gift credits with the transaction details for a pair of headphones"><img src="/assets/cases/fetta-credit.png" width="1044" height="496" alt="Gift credits with the transaction details for a pair of headphones" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap48 subhead">Withdrawing ₽33,000 without touching fundraiser proceeds</h3>
+        <p class="measure gap12">The team was discussing shortcut buttons for 25%, 50% and 100%. I suggested trying a simple scenario. The recipient wants to withdraw all gift proceeds and keep ₽15,000 from fundraisers. None of those buttons gives them ₽33,000.</p>
+        <p class="measure gap12">We agreed to <strong>let people enter a withdrawal amount</strong>. For scheduled payouts I showed both amounts. In this example ₽35,000 leaves the balance and ₽33,950 reaches the card after fees.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-payout.png" aria-label="Enlarge. Balance breakdown, scheduled payments and a manual withdrawal"><img src="/assets/cases/fetta-payout.png" width="1044" height="509" alt="Balance breakdown, scheduled payments and a manual withdrawal" loading="lazy" decoding="async"></a>
+        </figure>
+        <h3 class="measure gap48 subhead">Why I brought history onto the main balance screen</h3>
+        <p class="measure gap12">The history used to open in a panel on the right, behind a button. Recipients could see the total but couldn’t immediately check whether it included a particular gift.</p>
+        <p class="measure gap12"><strong>I placed the history below the balance summary.</strong> People can view credits and payouts together or separately. The list shows each payout’s status. Its details show the fee and the amount that will arrive.</p>
+        <figure class="figure gap24">
+          <a class="enlarge" href="/assets/cases/fetta-history.png" aria-label="Enlarge. Balance history and a card payout of ₽33,950 after fees on ₽35,000"><img src="/assets/cases/fetta-history.png" width="1044" height="544" alt="Balance history and a card payout of ₽33,950 after fees on ₽35,000" loading="lazy" decoding="async"></a>
+        </figure>
+        <h2 class="measure gap72" id="results"><span class="chapter">07<span>/</span>Results</span>What changed after launch</h2>
+        <p class="measure gap12">I checked individual flows on the test site. The release went live after I left. The team updated the wishlist and introduced pickup search by address, a detailed balance view and scheduled payouts.</p>
+        <p class="measure gap12">I compared Yandex Metrica figures before and after release. Registration completion rose from 61% to 75%, and cart-to-checkout conversion increased by 11%. The Fetta team also told me total revenue had grown.</p>
+        <h3 class="measure gap36 subhead">What the team brought back to the wishlist</h3>
+        <p class="measure gap12">I wanted visitors to see all the ways they could help. But every new product pushed fundraisers further down the grid. Users asked to keep important fundraisers in view. The team separated products and fundraisers again and restored priorities and manual sorting.</p>
+        <p class="measure gap12">I suggested keeping the combined grid and <strong>pinning selected fundraisers in a separate section</strong>. A shelter could then add bowls and leashes to its wishlist while keeping its food fundraiser at the top.</p>
+      </article>
+    </main>
+    <footer class="wrap">
+      <nav class="case-pagination" aria-label="All projects">
+        <a class="case-pagination__link" href="/en/vaiti/">
+          <img src="/assets/main-vaiti-card-local-placeholder.png?v=20260620-local-vaiti-placeholder-final-2" width="164" height="92" loading="lazy" alt="">
+          <div><span>Next case study</span><b>VAITI  →</b></div>
+        </a>
+        <a href="/en/#projects">←  All projects</a>
+        <a href="#top">Back to top  ↑</a>
+      </nav>
+      <div class="contacts">
+        <div>
+          <a class="email" href="mailto:kuznetsouad@gmail.com" aria-label="Email">kuznetsouad@gmail.com <span aria-hidden="true">↗</span></a>
+          <small>© 2026 kuznetsov.a</small>
+        </div>
+        <div class="contact-links">
+          <a class="telegram" href="https://t.me/kuznetsou_a" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+          <a href="/assets/cv-en.pdf" target="_blank" rel="noopener noreferrer">Résumé <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </footer>
+    <dialog class="viewer" aria-label="Image viewer">
+      <button type="button" aria-label="Close" autofocus>×</button>
+      <div class="viewport"></div>
+    </dialog>
+  </body>
+</html>

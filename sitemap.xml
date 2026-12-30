@@ -2,15 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kuznetsovad.site/</loc>
-    <lastmod>2026-05-31</lastmod>
   </url>
   <url>
     <loc>https://kuznetsovad.site/en/</loc>
-    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://kuznetsovad.site/fetta/</loc>
+  </url>
+  <url>
+    <loc>https://kuznetsovad.site/en/fetta/</loc>
   </url>
   <url>
     <loc>https://kuznetsovad.site/vaiti/</loc>
-    <lastmod>2026-05-31</lastmod>
   </url>
   <url>
     <loc>https://kuznetsovad.site/goora/</loc>
@@ -22,7 +25,6 @@
   </url>
   <url>
     <loc>https://kuznetsovad.site/en/vaiti/</loc>
-    <lastmod>2026-05-31</lastmod>
   </url>
   <url>
     <loc>https://kuznetsovad.site/en/goora/</loc>

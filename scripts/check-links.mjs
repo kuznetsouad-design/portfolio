@@ -8,6 +8,8 @@ const allowedExternalProtocols = new Set(["http:", "https:", "mailto:", "tel:"])
 const errors = [];
 
 const caseRoutes = new Set([
+  "/fetta/",
+  "/en/fetta/",
   "/vaiti/",
   "/goora/",
   "/employee-profile/",
@@ -17,15 +19,19 @@ const caseRoutes = new Set([
 ]);
 
 const expectedNextCase = new Map([
-  ["/vaiti/", "/goora/"],
+  ["/fetta/", "/vaiti/"],
+  ["/vaiti/", "/fetta/"],
   ["/goora/", "/employee-profile/"],
   ["/employee-profile/", "/vaiti/"],
-  ["/en/vaiti/", "/en/goora/"],
+  ["/en/fetta/", "/en/vaiti/"],
+  ["/en/vaiti/", "/en/fetta/"],
   ["/en/goora/", "/en/employee-profile/"],
   ["/en/employee-profile/", "/en/vaiti/"],
 ]);
 
 const expectedLanguageTargets = new Map([
+  ["/fetta/", { ru: "/fetta/", en: "/en/fetta/" }],
+  ["/en/fetta/", { ru: "/fetta/", en: "/en/fetta/" }],
   ["/", { ru: "/", en: "/en/" }],
   ["/en/", { ru: "/", en: "/en/" }],
   ["/vaiti/", { ru: "/vaiti/", en: "/en/vaiti/" }],
@@ -37,8 +43,8 @@ const expectedLanguageTargets = new Map([
 ]);
 
 const expectedHomeCards = new Map([
-  ["/", ["/vaiti/", "/goora/", "/employee-profile/"]],
-  ["/en/", ["/en/vaiti/", "/en/goora/", "/en/employee-profile/"]],
+  ["/", ["/fetta/", "/vaiti/"]],
+  ["/en/", ["/en/fetta/", "/en/vaiti/"]],
 ]);
 
 function walkFiles(dir) {
@@ -177,7 +183,7 @@ function assertInternalUrl(rawUrl, baseUrl, source, kind) {
     errors.push(`${source}: duplicated locale segment in ${kind} "${rawUrl}"`);
   }
 
-  if (/\/(?:vaiti|goora|employee-profile)\/assets\//.test(pathname)) {
+  if (/\/(?:fetta|vaiti|goora|employee-profile)\/assets\//.test(pathname)) {
     errors.push(`${source}: nested asset path in ${kind} "${rawUrl}"`);
   }
 
@@ -316,10 +322,8 @@ function checkRouteContracts(html, route, baseUrl, source) {
       .map((tag) => resolvedPath(hrefFromTag(tag), baseUrl))
       .filter(Boolean);
 
-    for (const expected of expectedCards) {
-      if (!cardHrefs.includes(expected)) {
-        errors.push(`${source}: homepage card href "${expected}" is missing`);
-      }
+    if (cardHrefs.length !== expectedCards.length || cardHrefs.some((url, i) => url !== expectedCards[i])) {
+      errors.push(`${source}: unexpected public projects or order: ${cardHrefs.join(", ")}`);
     }
   }
 
